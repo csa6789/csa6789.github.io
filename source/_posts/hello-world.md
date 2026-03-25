@@ -1,38 +1,39 @@
 ---
-title: Hello World
+title: 你好，世界！
+date: 2026-03-25 18:00:00
+tags:
+  - 随笔
+  - 博客
+categories:
+  - 生活
+description: 我的第一篇博客文章，记录开始写博客的心路历程
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
-## Quick Start
+## 欢迎来到我的博客 🎉
 
-### Create a new post
+这是我的第一篇博客文章，标志着我的数字花园正式开园！
 
-``` bash
-$ hexo new "My New Post"
-```
+### 为什么开始写博客？
 
-More info: [Writing](https://hexo.io/docs/writing.html)
+1. **记录成长** - 把学习过程中的心得体会记录下来
+2. **分享知识** - 如果能帮到其他人就再好不过了
+3. **锻炼写作** - 写作是一种重要的表达能力
+4. **建立连接** - 认识志同道合的朋友
 
-### Run server
+### 这个博客会写什么？
 
-``` bash
-$ hexo server
-```
+- **技术分享** - 编程、工具、效率
+- **学习笔记** - 读书笔记、课程总结
+- **生活感悟** - 思考、旅行、日常
 
-More info: [Server](https://hexo.io/docs/server.html)
+### 技术栈
 
-### Generate static files
+这个博客使用以下技术构建：
 
-``` bash
-$ hexo generate
-```
+- [Hexo](https://hexo.io/) - 快速的静态网站生成器
+- [NexT 主题](https://theme-next.js.org/) - 简洁优雅的 Hexo 主题
+- GitHub Pages - 免费托管
 
-More info: [Generating](https://hexo.io/docs/generating.html)
+---
 
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+感谢你的访问！期待与你交流。

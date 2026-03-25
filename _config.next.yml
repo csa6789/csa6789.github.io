@@ -1,0 +1,25 @@
+# NexT 主题配置
+scheme: Gemini
+
+menu:
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  tags: /tags/ || fa fa-tags
+  categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
+
+social:
+  GitHub: https://github.com/yourname || fab fa-github
+  E-Mail: mailto:your-email@example.com || fa fa-envelope
+
+footer:
+  since: 2024
+  icon:
+    name: fa fa-heart
+    color: "#ff0000"
+
+seo: true
+
+comments:
+  style: tabs
+  active:

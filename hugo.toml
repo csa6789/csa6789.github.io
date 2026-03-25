@@ -1,0 +1,32 @@
+baseURL = 'https://your-domain.com'
+languageCode = 'zh-CN'
+title = '周的个人博客'
+# theme = 'ananke'  # 暂时注释，使用静态文件
+
+[params]
+  author = '周'
+  description = '探索技术、分享生活、记录成长'
+  featured_image = '/images/hero-bg.jpg'
+  recent_posts_number = 5
+
+[menu]
+  [[menu.main]]
+    name = '首页'
+    url = '/'
+    weight = 10
+  [[menu.main]]
+    name = '文章'
+    url = '/posts/'
+    weight = 20
+  [[menu.main]]
+    name = '关于'
+    url = '/about/'
+    weight = 30
+  [[menu.main]]
+    name = '标签'
+    url = '/tags/'
+    weight = 40
+
+[taxonomies]
+  tag = 'tags'
+  category = 'categories'
